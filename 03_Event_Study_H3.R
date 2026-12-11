@@ -109,7 +109,7 @@ TIPOS         <- c("Programado", "No programado")
 # ------------------------------------------------------------------------------
 # 1. DATOS BVL
 # ------------------------------------------------------------------------------
-bvl <- read.csv(ARCHIVO_BVL, stringsAsFactors = FALSE, sep = ";") %>%
+bvl <- read.csv(ARCHIVO_BVL, stringsAsFactors = FALSE, sep = ";", fileEncoding = "UTF-8-BOM") %>%
   rename(fecha = Fecha, precio = igbvl) %>%
   mutate(
     fecha  = dmy(fecha),
